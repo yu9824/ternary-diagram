@@ -92,7 +92,7 @@ spec の依存とは別に、`_api.py` での衝突を避けるため、実装�
 
 ## Deferred to v4.0.0
 
-v3.x では直さず、v4.0.0 の準備で扱う項目。
+v3.x では直さず、v4.0.0 の準備で扱う項目。spec は v4-defaults（下の Specs）で、残りの作業は [issue #38](https://github.com/yu9824/ternary-diagram/issues/38) で追跡する。
 
 - 既定値の切り替えと `flag_cbar` の削除（CHANGELOG の Deprecations のとおり）
 - `PostDrawContext.has_colorbar` の判定を直す。登録済みのカラーバーと同じ mappable に利用者が `fig.colorbar` で別のカラーバーを足すと、登録済みのものが削除済みと判定される。v3.x では重複の FutureWarning が出ないだけだが、v4.0.0 の既定（既存ありなら自動追加しない）では 1 本余分に付く
@@ -106,3 +106,4 @@ v3.x では直さず、v4.0.0 の準備で扱う項目。
 - [x] region-plots -- 組成で指定した多角形を塗る `fill` と、組成点にテキストを置く `text` を追加し、相図を描けるようにする。Dependencies: plot-side-effects
 - [x] heatmaps -- 散布データを補間せず三角形で塗る `tripcolor` と、関数 f(a, b, c) を格子で評価して塗るヒートマップを追加する。Dependencies: plot-side-effects
 - [x] user-guide-docs -- 既存メソッドの docstring の充実、機能ごとの使い方ページ、README の刷新を行う。Dependencies: plot-side-effects, diagram-customization, region-plots, heatmaps
+- [ ] v4-defaults -- 上の「Deferred to v4.0.0」の項目を、v3.4.0 での予告（FutureWarning と文書、タスク 1〜4、済み）と v4.0.0 での切り替え（タスク 5〜8、未着手）の 2 段で進める。Dependencies: plot-side-effects
